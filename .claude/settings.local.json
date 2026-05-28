@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py *)",
+      "Bash(pip3 show *)",
+      "Bash(pip3 --version)",
+      "Bash(pip install *)",
+      "Bash(/c/Users/mfman/AppData/Local/Programs/Python/Python313/python.exe *)"
+    ]
+  }
+}
